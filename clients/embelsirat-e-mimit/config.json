@@ -1,0 +1,125 @@
+{
+  "template": "shop",
+  "demo": true,
+  "noindex": true,
+  "langs": [
+    "sq",
+    "en",
+    "de"
+  ],
+  "whatsapp": "",
+  "email": "info@shembull.com",
+  "instagram": "",
+  "timeZone": "Europe/Belgrade",
+  "retentionMonths": 6,
+  "currency": "€",
+  "delivery": true,
+  "pickup": true,
+  "kind": "cakes",
+  "title": "Ëmbëlsirat e Mimit: ëmbëlsira me porosi në WhatsApp (version provë)",
+  "description": "Version provë i një faqeje për Ëmbëlsirat e Mimit në Prishtinë: bombicat me çmime dhe porosi në WhatsApp. Përgatitur nga Ardeno.",
+  "name": "Ëmbëlsirat e Mimit",
+  "address": "Prishtinë",
+  "phone": "+383 45 886 179",
+  "mapUrl": "https://maps.google.com/?q=42.6610625,21.1403594",
+  "hours": {
+    "0": null,
+    "1": [
+      "09:30",
+      "19:00"
+    ],
+    "2": [
+      "09:30",
+      "19:00"
+    ],
+    "3": [
+      "09:30",
+      "19:00"
+    ],
+    "4": [
+      "09:30",
+      "19:00"
+    ],
+    "5": [
+      "09:30",
+      "19:00"
+    ],
+    "6": [
+      "09:30",
+      "19:00"
+    ]
+  },
+  "categories": [
+    {
+      "id": "bombica",
+      "n": {
+        "sq": "Bombica",
+        "en": "Bombica",
+        "de": "Bombica"
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "klasike",
+      "cat": "bombica",
+      "price": 0.7,
+      "n": {
+        "sq": "Bombicë klasike",
+        "en": "Classic bombica",
+        "de": "Klassische Bombica"
+      }
+    },
+    {
+      "id": "cokollate",
+      "cat": "bombica",
+      "price": 1.2,
+      "tag": {
+        "sq": "Popullore në Wolt",
+        "en": "Popular on Wolt",
+        "de": "Beliebt bei Wolt"
+      },
+      "n": {
+        "sq": "Bombicë me çokollatë",
+        "en": "Chocolate bombica",
+        "de": "Schokoladen-Bombica"
+      }
+    },
+    {
+      "id": "lotus",
+      "cat": "bombica",
+      "price": 1.2,
+      "tag": {
+        "sq": "Popullore në Wolt",
+        "en": "Popular on Wolt",
+        "de": "Beliebt bei Wolt"
+      },
+      "n": {
+        "sq": "Bombicë Lotus",
+        "en": "Lotus bombica",
+        "de": "Lotus-Bombica"
+      }
+    },
+    {
+      "id": "fistek",
+      "cat": "bombica",
+      "price": 1.2,
+      "n": {
+        "sq": "Bombicë me fëstëk",
+        "en": "Pistachio bombica",
+        "de": "Pistazien-Bombica"
+      }
+    }
+  ],
+  "text": {
+    "sq": {
+      "demo": "Version provë për Ëmbëlsirat e Mimit, përgatitur nga Ardeno. Porositë këtu nuk dërgohen askund; produktet dhe çmimet duhen konfirmuar. Oraret janë ato të dërgesave në Wolt; emaili është shembull."
+    },
+    "en": {
+      "demo": "Trial version for Ëmbëlsirat e Mimit, prepared by Ardeno. Orders here are not sent anywhere; products and prices need confirming. Hours are the Wolt delivery hours; the email is an example."
+    },
+    "de": {
+      "demo": "Testversion für Ëmbëlsirat e Mimit, erstellt von Ardeno. Bestellungen werden hier nirgendwohin gesendet; Produkte und Preise müssen bestätigt werden. Die Zeiten sind die Wolt-Lieferzeiten; die E-Mail ist ein Beispiel."
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "template": "shop",
+  "demo": true,
+  "noindex": true,
+  "langs": [
+    "sq",
+    "en",
+    "de"
+  ],
+  "whatsapp": "",
+  "email": "info@shembull.com",
+  "instagram": "",
+  "timeZone": "Europe/Belgrade",
+  "retentionMonths": 6,
+  "currency": "€",
+  "delivery": true,
+  "pickup": true,
+  "kind": "cafe",
+  "title": "Kafeinë: menyja dhe porosi në WhatsApp (version provë)",
+  "description": "Version provë i një faqeje për Kafeinë në Prishtinë: kafetë me çmime dhe porosi në WhatsApp. Përgatitur nga Ardeno.",
+  "name": "Kafeinë",
+  "address": "Prishtinë",
+  "phone": "+383 48 514 516",
+  "mapUrl": "https://maps.google.com/?q=42.6617875,21.1597031",
+  "hours": {
+    "0": [
+      "07:30",
+      "22:30"
+    ],
+    "1": [
+      "07:30",
+      "22:30"
+    ],
+    "2": [
+      "07:30",
+      "22:30"
+    ],
+    "3": [
+      "07:30",
+      "22:30"
+    ],
+    "4": [
+      "07:30",
+      "22:30"
+    ],
+    "5": [
+      "07:30",
+      "22:30"
+    ],
+    "6": [
+      "07:30",
+      "22:30"
+    ]
+  },
+  "categories": [
+    {
+      "id": "coffee",
+      "n": {
+        "sq": "Kafe dhe më shumë",
+        "en": "Coffee & more",
+        "de": "Kaffee & mehr"
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "spanish-latte",
+      "cat": "coffee",
+      "price": 1.8,
+      "n": {
+        "sq": "Spanish Latte",
+        "en": "Spanish Latte",
+        "de": "Spanish Latte"
+      }
+    },
+    {
+      "id": "caramel-latte",
+      "cat": "coffee",
+      "price": 2.4,
+      "n": {
+        "sq": "Caramel Latte",
+        "en": "Caramel Latte",
+        "de": "Caramel Latte"
+      }
+    },
+    {
+      "id": "mocha",
+      "cat": "coffee",
+      "price": 2.0,
+      "n": {
+        "sq": "Mocha",
+        "en": "Mocha",
+        "de": "Mocha"
+      }
+    },
+    {
+      "id": "espresso-freddo",
+      "cat": "coffee",
+      "price": 1.6,
+      "n": {
+        "sq": "Espresso Freddo",
+        "en": "Espresso Freddo",
+        "de": "Espresso Freddo"
+      }
+    },
+    {
+      "id": "cappuccino-freddo",
+      "cat": "coffee",
+      "price": 2.2,
+      "n": {
+        "sq": "Cappuccino Freddo",
+        "en": "Cappuccino Freddo",
+        "de": "Cappuccino Freddo"
+      }
+    },
+    {
+      "id": "matcha-latte",
+      "cat": "coffee",
+      "price": 3.8,
+      "n": {
+        "sq": "Matcha Latte",
+        "en": "Matcha Latte",
+        "de": "Matcha Latte"
+      }
+    },
+    {
+      "id": "tiramisu-latte",
+      "cat": "coffee",
+      "price": 3.3,
+      "n": {
+        "sq": "Tiramisu Latte",
+        "en": "Tiramisu Latte",
+        "de": "Tiramisu Latte"
+      }
+    },
+    {
+      "id": "affogato",
+      "cat": "coffee",
+      "price": 3.2,
+      "n": {
+        "sq": "Affogato",
+        "en": "Affogato",
+        "de": "Affogato"
+      }
+    }
+  ],
+  "text": {
+    "sq": {
+      "demo": "Version provë për Kafeinë, përgatitur nga Ardeno. Porositë këtu nuk dërgohen askund; produktet dhe çmimet duhen konfirmuar. Oraret janë ato të dërgesave në Wolt; emaili është shembull."
+    },
+    "en": {
+      "demo": "Trial version for Kafeinë, prepared by Ardeno. Orders here are not sent anywhere; products and prices need confirming. Hours are the Wolt delivery hours; the email is an example."
+    },
+    "de": {
+      "demo": "Testversion für Kafeinë, erstellt von Ardeno. Bestellungen werden hier nirgendwohin gesendet; Produkte und Preise müssen bestätigt werden. Die Zeiten sind die Wolt-Lieferzeiten; die E-Mail ist ein Beispiel."
+    }
+  }
+}
